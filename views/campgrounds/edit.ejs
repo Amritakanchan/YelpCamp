@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editing Campground</title>
+</head>
+<body>
+    <form action="/campgrounds/<%= campground._id %>?_method=PUT" method="POST">
+        <div>
+            <label for="tittle">Tittle</label>
+            <input type="text" id="tittle" name="campground[tittle]" value="<%=campground.tittle%>"> <!-- campground[tittle] is used to create an object with the name campground and tittle as its property -->
+        </div>
+        <div>
+            <label for="location">Location</label>
+            <input type="text" id="location" name="campground[location]" value="<%=campground.location %>"> 
+        </div>
+        <button>Update !</button>
+    </form>
+
+    <a href="/campgrounds/<%= campground._id %>">Back to campgrounds</a>
+</body>
+</html>

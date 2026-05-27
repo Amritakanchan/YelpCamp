@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show</title>
+</head>
+<body>
+    <h1>Campground Details</h1>
+
+   <p> <b>Name</b> : <%= campground.tittle %> </p>
+    <p> <b>Location</b> : <%= campground.location %> </p>
+
+    <a href="/campgrounds" style="padding-right: 10px" > Back to all Campgrounds</a>
+
+    <a href="/campgrounds/<%=campground._id%>/edit">Edit Campground</a> <br> <br>
+
+    <form action="/campgrounds/<%=campground._id%>?_method=DELETE" method="POST">
+        <button>DELETE</button>
+    </form>
+</body>
+</html>
